@@ -6,7 +6,7 @@ A continuous integration platform for Pyblish.
 
 ### Introduction
 
-Pyblish fosters test-driven content creation. But for your content to be tested for correctness, your plug-ins must be tested too. Pyblish CI provides the means to run a test-suite for Pyblish plug-ins against a supported hosts, such as various versions of Maya and Houdini in an automated fashion.
+Pyblish fosters test-driven content creation. But for your content to be tested for correctness, your plug-ins must be tested too. Pyblish CI provides the means to run a test-suite for Pyblish plug-ins against a series of supported hosts, such as various versions of Maya and Houdini in an automated fashion.
 
 <br>
 <br>
