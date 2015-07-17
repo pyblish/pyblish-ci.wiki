@@ -1,1 +1,0 @@
-Inside of a virtual environment, your current working directory is `/root`, your user is also `root`.
