@@ -15,12 +15,20 @@ $ whoami
 root
 ```
 
+<br>
+<br>
+<br>
+
 ### Virtual file-system
 
 The file-system you gain access to is the one provided by [mayabase-centos](https://registry.hub.docker.com/u/mottosso/mayabase-centos/) which boils down the the following utilities useful to you and your tests.
 
 - git
 - pip
+
+<br>
+<br>
+<br>
 
 ### Host Python
 
