@@ -32,9 +32,9 @@ The file-system you gain access to is the one provided by [mayabase-centos](http
 
 ### Host Python
 
-Within a virtual environment, `hpython` refers to the host's Python interpreter, such as `/maya/bin/mayapy` for Maya and `/nuke/python` for Nuke. This makes it so that your tests can run in any arbitrary environment, regardless of what a host refers to as it's Python interpreter.
+Within a virtual environment, `hpython` refers to the host's Python interpreter, such as `/maya/bin/mayapy` for Maya and `/nuke/python` for Nuke. These "common" executables are shared amongst all images on Pyblish CI.
 
-**All executables**
+**Available executables**
 
 - `hpython`
 - `hpip`
