@@ -22,6 +22,11 @@ The file-system you gain access to is the one provided by [mayabase-centos](http
 - git
 - pip
 
-### Python
+### Host Python
 
-Where relevant, `python` is an alias for the native Python interpreter of a host. For example, Maya distributes a binary called `python-bin`, a.k.a. `mayapy`, within the virtual environment this executable is accessible by calling `python`. This makes it so that your tests can run in any arbitrary environment, regardless of what a host refers to as it's Python interpreter.
+Within a virtual environment, `hpython` refers to the host's Python interpreter, such as `/maya/bin/mayapy` for Maya and `/nuke/python` for Nuke. This makes it so that your tests can run in any arbitrary environment, regardless of what a host refers to as it's Python interpreter.
+
+**All executables**
+
+- `hpython`
+- `hpip`
