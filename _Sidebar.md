@@ -3,7 +3,7 @@ Pyblish Continuous Integration Platform
 **Table of contents**
 
 - [[Home]]
-- [[Virtual environment]]
+- [[Virtual Environment]]
 - [[Hardware]]
 
 **Reference**
