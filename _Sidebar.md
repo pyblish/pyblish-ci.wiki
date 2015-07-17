@@ -7,3 +7,4 @@ Pyblish Continuous Integration Platform
 **Reference**
 
 - [[.pyblish]]
+- [[Current working directory]]
