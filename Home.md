@@ -4,12 +4,15 @@ A continuous integration platform for Pyblish.
 <br>
 <br>
 
-
 ### Introduction
 
 Pyblish runs on plug-ins, and plug-ins need testing. Pyblish CI is a way of testing plug-ins in a multitude of hosts automatically, whenever a change is made to its repository on GitHub, without requiring any additional work on part of the developer.
 
 If you are familiar with Travis CI, you will feel right at home.
+
+<br>
+<br>
+<br>
 
 ### Usage
 
