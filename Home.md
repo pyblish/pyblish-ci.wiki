@@ -4,9 +4,19 @@ A continuous integration platform for Pyblish.
 <br>
 <br>
 
+
 ### Introduction
 
-Pyblish fosters test-driven content creation. But for your content to be tested for correctness, your plug-ins must be tested too. Pyblish CI provides the means to run a test-suite for Pyblish plug-ins against a series of supported hosts, such as various versions of Maya and Houdini in an automated fashion.
+Pyblish runs on plug-ins, and plug-ins need testing. Pyblish CI is a way of testing plug-ins in a multitude of hosts automatically, whenever a change is made to its repository on GitHub, without requiring any additional work on part of the developer.
+
+If you are familiar with Travis CI, you will feel right at home.
+
+### Usage
+
+1. Create a [[.pyblish]] configuration file and add it to your repository
+1. Register a webhook to http://ci.pyblish.com/handler
+
+And that's it. Now whenever a push or pull-request is made or is updated, your [[.pyblish]] configuration file is executed remotely and results published at http://ci.pyblish.com/jobs/<user>/<repository>/<job>
 
 <br>
 <br>
