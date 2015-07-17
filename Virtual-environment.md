@@ -30,7 +30,7 @@ The file-system you gain access to is the one provided by [mayabase-centos](http
 <br>
 <br>
 
-### Host Python
+### Common executables
 
 Within a virtual environment, `hpython` refers to the host's Python interpreter, such as `/maya/bin/mayapy` for Maya and `/nuke/python` for Nuke. These "common" executables are shared amongst all images on Pyblish CI.
 
