@@ -23,8 +23,15 @@ root
 
 The file-system you gain access to is the one provided by [mayabase-centos](https://registry.hub.docker.com/u/mottosso/mayabase-centos/) which boils down the the following utilities useful to you and your tests.
 
+**System packages**
+
 - git
 - pip
+
+**Python packages**
+
+- nose
+- mock
 
 <br>
 <br>
