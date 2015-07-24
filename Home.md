@@ -19,7 +19,7 @@ If you are familiar with Travis CI, you will feel right at home.
 1. Create a [[.pyblish]] configuration file and add it to your repository
 1. Register a webhook to http://ci.pyblish.com/handler
 
-And that's it. Now whenever a push or pull-request is made or is updated, your [[.pyblish]] configuration file is executed remotely and results published at http://ci.pyblish.com/jobs/<user>/<repository>/<job>
+And that's it. Now whenever a push or pull-request is made or is updated, your [[.pyblish]] configuration file is executed remotely and results published at `http://ci.pyblish.com/jobs/<user>/<repository>/<job>`.
 
 <br>
 <br>
